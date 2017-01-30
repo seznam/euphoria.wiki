@@ -14,3 +14,5 @@ In summary the goals and motivation for the projects are:
 * Provide support for different execution engines (while allowing for a certain, constant overhead.)
   * Adapters to specific engines are allowed to have a certain, but constant overhead. Of course, the desire is to have this constant overhead as close as zero.
   * Although not trivial, writing an adapter to an execution engine is supposed to be possible with reasonable effort. The API is internally designed in such a way, that translating a user provided program into an engine specific execution plan requires support for only a minimum of operations/operators.
+
+These points are indeed similar to the goals of the [Apache Beam](https://beam.apache.org/) project. Euphoria is in fact an alternative implementation of the concepts described publicly in the 2015 Google paper ["The Dataflow Model: A Practical Approach to Balancing Correctness, Latency, and Cost in Massive-Scale, Unbounded, Out-of-Order Data Processing"](https://research.google.com/pubs/pub43864.html).
