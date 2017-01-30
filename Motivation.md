@@ -9,6 +9,7 @@ In summary the goals and motivation for the projects are:
   * The main difference between the two are runtime characteristics and should not be affecting business logic.
 * Provide an engine agnostic API allowing to switch/exchange the underlying executing technology without changing the application code. This is, allow applications to be written without being "locked into" a specific framework.
   * Technologies come and go. Especially in the field of "big data" these days, we see a lot of innovation and want to leverage and try out the new engines/runtimes. With a neutral API, we are free to build adapters to these new technologies and evaluate their potentials early on.
+* Provide a type-safe API to avoid "getting lost" in complicated programs, avoiding unnecessary runtime failures due to invalid assumptions about the processed data types.
 * Provide a declarative, less verbose API leveraging Java 8's lambda expressions.
   * Java 8 can considerably cut down the level of verbosity typically seen in Java code by allowing programmers to leverage Lambda expressions. Euphoria's API is designed with Lambdas in mind.
 * Provide support for different execution engines (while allowing for a certain, constant overhead.)
