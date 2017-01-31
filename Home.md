@@ -9,4 +9,4 @@ Welcome to the Euphoria wiki! Euphoria is an open source Java API for creating u
 
 ## Euphoria friends
 
-* Euphoria is being used to implement various jobs in the back-end of the web-crawler at [Seznam.cz](https://www.seznam.cz/) to crunch numbers over large collections of data, as well as to process data in a streaming fashion to provide quickly available responses.
+* Euphoria is being used to implement various jobs in the back-end of the web-crawler at [Seznam.cz](https://search.seznam.cz/) to crunch numbers over large collections of data, as well as to process data in a streaming fashion to provide quickly available responses.
