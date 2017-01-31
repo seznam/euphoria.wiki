@@ -3,8 +3,8 @@ Welcome to the Euphoria wiki! Euphoria is an open source Java API for creating u
 
 ## Overview
 
-* You can read more about the goals of this project in the [Motivation] page.
-* The [Concepts] page tries to get you started by explaining the API's most important aspects and walking through a "hello, world" example.
+* You can read more about the goals of this project in the [[Motivation]] page.
+* The [[Concepts]] page tries to get you started by explaining the API's most important aspects and walking through a "WordCount" example.
 
 
 ## Euphoria friends
