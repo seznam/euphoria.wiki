@@ -6,7 +6,7 @@ In summary the goals and motivation for the projects are:
 
 * Provide a unified API supporting batch and stream processing using the same application code.
   * The application code shall be unaware of the fact that might happen to process a stable dataset or one being streamed from a live source.
-  * The main difference between the two are runtime characteristics and should not be affecting business logic.
+  * The main difference between these two processing paradigms are just runtime characteristics (latency, throughput, accuracy) that should not affect the business logic.
 * Provide an engine agnostic API allowing to switch/exchange the underlying executing technology without changing the application code. This is, allow applications to be written without being "locked into" a specific framework.
   * Technologies come and go. Especially in the field of "big data" these days, we see a lot of innovation and want to leverage and try out the new engines/runtimes. With a neutral API, we are free to build adapters to these new technologies and evaluate their potentials early on.
 * Provide a type-safe API to avoid "getting lost" in complicated programs, avoiding unnecessary runtime failures due to invalid assumptions about the processed data types.
