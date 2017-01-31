@@ -1,3 +1,5 @@
+## Terms
+
 Euphoria client API consists of the following main items:
 
 * __Dataset__: Represents a logical view on a - typically distributed - set of data. Such a data set may be files persisted on disk, data read from a Kafka topic, or transient data being the result of a computation. An important characteristic of a data set is:
@@ -11,6 +13,8 @@ Euphoria client API consists of the following main items:
   * `ReduceStateByKey`: Reduces its input elements of a particular group/key to zero, one, or many values. This is a rather complex operator rarely used directly by user code.  Nevertheless, it is the base of other higher-level operators.
   * `Union`: A union allows viewing two data sets as one in subsequent processing. `Unions` are restricted two input data sets of the same element type.
 * __Flow__: A chain of transformations/operators of data sets. The output of one operator typically serves as the input to another. Such chains form a _directed acyclic graph (DAG)_ starting with one or more `DataSources` while ending in one or more `DataSinks`. One  chain of transformations or simply flow is considered independend of another.
+
+## Example walkthrough
 
 The following "WordCount" example demonstrates the API:
 
