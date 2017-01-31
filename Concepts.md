@@ -96,8 +96,8 @@ MapElements.named("FORMAT")
 //
 // This is the part of our program which is specific to a particular
 // technology. Further tweaking of the specific executor typically does
-// occure here by supplying particular configuration settings. You want
-// to keep this apart from the definition of the flow to easily swap the
+// occur here in form of supplying particular configuration settings. You want
+// to keep this code separate from the definition of the flow to easily swap the
 // executor for another one if desired.
 Executor executor = new FlinkExecutor();
 executor.submit(flow).get();
