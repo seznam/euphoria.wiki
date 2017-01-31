@@ -14,6 +14,7 @@ Euphoria client API consists of the following main items:
   * `Union`: A union allows viewing two data sets as one in subsequent processing. `Unions` are restricted two input data sets of the same element type.
 * __Flow__: A chain of transformations/operators of data sets. The output of one operator typically serves as the input to another. Such chains form a _directed acyclic graph (DAG)_ starting with one or more `DataSources` while ending in one or more `DataSinks`. One  chain of transformations or simply flow is considered independend of another.
 
+
 ## Example walkthrough
 
 The following "WordCount" example demonstrates the API:
@@ -105,4 +106,27 @@ MapElements.named("FORMAT")
 // executor for another one if desired.
 Executor executor = new FlinkExecutor();
 executor.submit(flow).get();
+```
+
+
+## Packaging and running
+
+Euphoria flows translate to ordinary jobs on the targeted technology
+at runtime.  Therefore, packaging up a euphoria program is no
+different than preparing a job package let's say for Apache Flink or
+Apache Spark.  Of course, you have to include the `euphoria` library
+dependencies.
+
+Given the above "WordCount" example, we would first wrap it into a
+class with a main method submitting the flow to the `FlinkExecutor`,
+Then we would prepare a "flat jar" including all required dependencies
+and execute the program using Flink's job submission script:
+
+```sh
+$ flink run -m yarn-cluster \
+            -yn 2 -ys 10 -ytm 1024 \
+            -c cz.seznam.euphoria.example.WordCount \
+            wordcount-assembly.jar \
+            hdfs:///tmp/wc-input/ \
+            hdfs://tmp/wc-output/
 ```
