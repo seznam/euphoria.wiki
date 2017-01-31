@@ -130,3 +130,6 @@ $ flink run -m yarn-cluster \
             hdfs:///tmp/wc-input/ \
             hdfs://tmp/wc-output/
 ```
+
+Similarly, for an execution on Apache Spark we would utilize the
+`spark-submit` script.
