@@ -125,11 +125,12 @@ and execute the program using Flink's job submission script:
 ```sh
 $ flink run -m yarn-cluster \
             -yn 2 -ys 10 -ytm 1024 \
-            -c cz.seznam.euphoria.example.WordCount \
+            -c cz.seznam.euphoria.examples.worldcount.SimpleWordCount \
             wordcount-assembly.jar \
             hdfs:///tmp/wc-input/ \
             hdfs://tmp/wc-output/
 ```
 
 Similarly, for an execution on Apache Spark we would utilize the
-`spark-submit` script.
+`spark-submit` script. An example of how to package up the "flat jar"
+is demonstrated in the [euphoria-examples module](https://github.com/seznam/euphoria/tree/master/euphoria-examples).
