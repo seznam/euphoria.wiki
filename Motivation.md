@@ -1,8 +1,8 @@
-Euphoria's origins reach back into 2014 where we started exploring the idea to describe computations independent of a specific engine.  The initial goal was to write programs which then could be executed on different big data processing platforms.  This would allow us to evaluate new technologies without having to fully rewrite our programs.
+Euphoria's origins reach back into 2014 when we started exploring the idea to describe computations independent of a specific engine. The initial goal was to write programs which then could be executed on different big data processing platforms. This would allow us to adopt new technologies without having to fully rewrite our programs.
 
 With a declarative Java API able to describe our batch programs and an execution engine on top of Apache Spark and a non-distributed, in-memory executor, we became more and more interested in unifying batch and streams processing.  Since then, abstracting away the aspects of batched/streamed input/output of a Euphoria's program execution to the client code has become an additional goal.
 
-In summary the goals and motivation for the projects are:
+In summary the goals and motivation for the project are:
 
 * Provide a unified API supporting batch and stream processing using the same application code.
   * The application code shall be unaware of the fact that might happen to process a stable dataset or one being streamed from a live source.
