@@ -50,7 +50,7 @@ This module brings compatibility with Hadoop. Adds support of reading/writing da
 
 ## euphoria-kafka_0.10
 
-This module adds connector to Apache Kafka. _Note that it supports only for the latest version 0.10 of Kafka. Thus it's not backward compatible at the moment._
+This module adds connector to Apache Kafka. _Note that only the latest version 0.10 of Kafka is supported. Thus it's not backward compatible at the moment with the previous major releases of Kafka._
 
 ```xml
 <dependency>
