@@ -1,5 +1,3 @@
-## Source/Sink URIs
-
 A `Flow` allows us using the `#createInput` and `#createOutput`
 methods to obtain data sets representing external sources to read data
 from or sinks to store data to.  These methods come in two flavors:
