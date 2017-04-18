@@ -26,7 +26,7 @@ unix-time-in-millis \t query
 
 ### Implementations
 
-* [Native Flink - DataStream API](https://github.com/seznam/euphoria/blob/benchmarks/native-flink/src/main/java/cz/seznam/euphoria/benchmarks/flink/StreamTrendsFlink.java)
+* [Native Flink - DataStream API](https://github.com/seznam/euphoria/blob/master/benchmarks/native-flink/src/main/java/cz/seznam/euphoria/benchmarks/flink/StreamTrendsFlink.java)
 * [Native Flink - DataSet API](https://github.com/seznam/euphoria/blob/master/benchmarks/native-flink/src/main/java/cz/seznam/euphoria/benchmarks/flink/BatchTrendsFlink.java)
 * [Native Spark - RDD API](https://github.com/seznam/euphoria/blob/master/benchmarks/native-spark/src/main/java/cz/seznam/euphoria/benchmarks/spark/BatchTrendsSpark.java)
 * Native Spark - DStream API: not yet implemented
