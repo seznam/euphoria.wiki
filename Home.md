@@ -6,7 +6,7 @@ creating unified big-data processing flows.
 
 * The [[Motivation]] page presents development of the idea and goals
   of the project.
-* Get started on the [[Concepts]] page where the API's most important
+* Get started on the [[Features]] and [[Concepts]] page where the API's most important
   aspects are explained on a "WordCount" example walk through.
 
 
