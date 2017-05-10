@@ -18,4 +18,4 @@ Euphoria client API consists of the following main items:
 ## Examples
 
 1. A walk through [a simple, non-windowed word count](https://github.com/seznam/euphoria/blob/master/euphoria-examples/src/main/java/cz/seznam/euphoria/examples/wordcount/SimpleWordCount.java)
-2. A walk through a [windowed, word-count-like program](https://github.com/seznam/euphoria/blob/master/euphoria-examples/src/main/java/cz/seznam/euphoria/examples/wordcount/AccessLogCount.java).
+2. A walk through a [windowed, word-count-like program](https://github.com/seznam/euphoria/blob/master/euphoria-examples/src/main/java/cz/seznam/euphoria/examples/wordcount/AccessLogCount.java)
