@@ -31,3 +31,11 @@
 * Metrics/Accumulators
   * Euphoria supports executor-independent access to pre-defined metrics, e.g. counters, histograms, timers
   * Euphoria does not support user-defined, custom metrics
+
+
+## Executors
+
+The above mentioned features are supported on the following executor modes:
+
+* Spark batch only
+* Flink batch and streaming
