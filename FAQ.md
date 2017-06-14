@@ -12,8 +12,6 @@ As the for the differences:
 * All Euphoria back-ends are supposed to guarantee the same semantics. We maintain a central test suite which all Euphoria back-ends have to pass.
 * Unlike Beam, it does _not_ try to come with its own de-/serialization abstraction. It leaves this aspect intentionally to be environment/engine specific.
 * Unlike Beam, Euphoria does not support Python and is not very likely to support it.
-* Unlike Beam, Euphoria does not support side-inputs/-output.
-* Unlike Beam, Euphoria does not support _[Meta]data driven triggers._
+* Euphoria currently does not support side-inputs/-output (feature request #124).
+* Euphoria does not support _[Meta]data driven triggers._ (feature request #140)
 * Unlike the Beam model, Euphoria currently does not support the _Accumulating_ and _Accumulating & Retracting_ refinements to early emitted values.
-
-Since both projects have not reached their 1.0 releases it is very likely they will learn from each other, and thus blurring further the differences over time.
