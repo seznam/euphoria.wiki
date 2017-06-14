@@ -15,4 +15,4 @@ As the for the differences:
 * Euphoria currently does not support side-inputs/-output (feature request #124).
 * Euphoria does not support _[Meta]data driven triggers._ (feature request #140)
 * Unlike the Beam model, Euphoria currently does not support the _Accumulating_ and _Accumulating & Retracting_ refinements to early emitted values.
-* Euphoria was a concept of _attached windowing_ which has the semantics that once you define a windowing in your data processing chain, the _same_ windowing will be applied to all downstream stateful operations, unless you manually change it
+* Euphoria has a concept of _attached windowing_ which has the semantics that once you define a windowing in your data processing chain, the _same_ windowing will be applied to all downstream stateful operations, unless you manually change it
