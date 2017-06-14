@@ -35,7 +35,7 @@
 
 ## Executors
 
-The above mentioned features are supported on the following executor modes:
+The above mentioned features are supported in the following executor modes:
 
 * Spark batch only
 * Flink batch and streaming
