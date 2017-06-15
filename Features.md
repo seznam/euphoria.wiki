@@ -28,7 +28,7 @@
       * Custom triggers
       * Allowed lateness
       * Timers
-* Metrics/Accumulators
+* [Metrics/Accumulators](https://github.com/seznam/euphoria/wiki/Accumulators)
   * Euphoria supports executor-independent access to pre-defined metrics, e.g. counters, histograms, timers
   * Euphoria does not support user-defined, custom metrics
 
