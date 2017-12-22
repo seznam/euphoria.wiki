@@ -83,7 +83,7 @@ public class MyFlowTest {
   }
 
   @Test
-  public void test_secondt() {
+  public void test_second() {
     execute(new MyFlowTestCase() {
 
       @Override
@@ -99,4 +99,21 @@ public class MyFlowTest {
     });
   }
 }
+
 ```
+
+## Sorted values in reduce operations
+Sorting of user values in reducing operations should be generally avoided, if possible. If user wants to retrieve top N candidates from a dataset by some score, the best option is `TopPerKey`.
+If sorting is unavoidable, then there is possibility to sort keys in `ReduceByKey` as follows:
+```java
+    Dataset<Pair<String, Integer>> in = null;
+    Dataset<Pair<String, List<Integer>>> output = ReduceByKey.of(in)
+        .keyBy(Pair::getFirst)
+        .valueBy(Pair::getSecond)
+        .reduceBy(s -> s.collect(Collectors.toList()))
+        .withSortedValues(Integer::compare)
+        .output();
+```
+which will produce output dataset with list of inputs per input key sorted. There are several configuration options to pay attention to, mostly:
+ * `euphoria.spill.buffer.items` ... Number of items to be buffered in memory before spill occurs (default 10000)
+ * `euphoria.spill.tmp.dir` ........ Path to local directory to use as spilling directory (default ./)
