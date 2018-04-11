@@ -27,7 +27,7 @@ public class MyFlowBuilder {
 
 This flow design allows very easy testing. We just need to define input `Dataset` (which easy, because it does not care about how data are read) and excepted output `Dataset`. It is usually good practice to create AbstractTestCase class, with abstract methods to define input and output, and reuse it between test cases.
 
-Please note, that outputs should be compared using `DatasetAssert.unorderedEquals`, which is available in `euphoria-core` test jar.
+Please note, that outputs should be compared using `DatasetAssert.unorderedEquals`, which is available in `euphoria-testing` artifact.
 
 Example for our `FlowBuilder` could look like this:
 
